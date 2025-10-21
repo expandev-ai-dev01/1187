@@ -1,0 +1,1 @@
+export { CustomerRegisterPage } from './main';
